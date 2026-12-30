@@ -1568,8 +1568,12 @@
       "url": "https://raw.githubusercontent.com/Bi8Boi/Hand-Painted-Icon/master/Universal/ALittle.png"
     },
     {
-        "name": "ChinaUnicom",
-        "url": "https://raw.githubusercontent.com/Bi8Boi/Hand-Painted-Icon/master/Universal/ChinaUnicom.png"
+      "name": "ChinaUnicom",
+      "url": "https://raw.githubusercontent.com/Bi8Boi/Hand-Painted-Icon/master/Universal/ChinaUnicom.png"
+    },
+    {
+      "name": "MoLiNaiBai",
+      "url": "https://raw.githubusercontent.com/Bi8Boi/Hand-Painted-Icon/master/Universal/MoLiNaiBai.png"
     }
   ]
 }
